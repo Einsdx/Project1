@@ -1,0 +1,44 @@
+# ========== 敏感文件（绝对不能传）==========
+authorized_keys
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# ========== Python 缓存 ==========
+__pycache__/
+*.py[cod]
+*.pyc
+*.egg-info/
+.eggs/
+
+# ========== 虚拟环境 ==========
+venv/
+env/
+.venv/
+
+# ========== 模型权重 / 大文件 ==========
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+sam2_weight/
+
+# ========== 视频 / 输出 ==========
+*.mp4
+*.avi
+*.mov
+video/
+output/
+results/
+
+# ========== 第三方源码（用 README 说明依赖即可）==========
+sam2_main/
+
+# ========== 编辑器 / 系统垃圾 ==========
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
